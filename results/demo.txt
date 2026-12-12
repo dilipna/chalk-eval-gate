@@ -1,0 +1,9 @@
+chalk-eval-gate demo: 120 rows, 3 baseline runs vs 3 candidate runs, scorer intent-match
+
+[PASS ] no code change               intent-match: 0.825 -> 0.844  drop -0.019 (allowed 0.047, CI [-0.075, +0.033])
+[BLOCK] prompt edit breaks 12 rows   intent-match: 0.825 -> 0.753  drop +0.072 (allowed 0.047, CI [+0.003, +0.147])
+        - score dropped 0.072, more than the allowed 0.047 (95% CI of the drop 0.003 to 0.147)
+[BLOCK] SUCCEEDED, 6 rows errored    intent-match: 0.825 -> 0.789  drop +0.036 (allowed 0.047, CI [-0.025, +0.097])
+        - 6 rows error on the candidate but not on the baseline
+[BLOCK] latency doubled              intent-match: 0.825 -> 0.844  drop -0.019 (allowed 0.047, CI [-0.075, +0.033])
+        - latency_ms p95 1805.5 > budget 1200.0

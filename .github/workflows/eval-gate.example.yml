@@ -1,0 +1,34 @@
+# Example only: not run against a real Chalk environment.
+#
+# Assumes an earlier job deployed this PR to a Chalk branch (Chalk's
+# chalk-ai/deploy-action does this; see the GitHub Actions guide on
+# docs.chalk.ai for its inputs) and created k runs of the Release evaluation
+# against the branch's task version. How to point an Evaluation at a branch
+# deploy's function version is the one step I could not confirm from the docs.
+name: eval-gate
+on: pull_request
+
+jobs:
+  eval-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install "chalk-eval-gate[chalk] @ git+https://github.com/dilipna/chalk-eval-gate"
+      - name: Create candidate runs (team-specific, not written yet)
+        id: runs
+        run: echo "ids=REPLACE_WITH_RUN_IDS" >> "$GITHUB_OUTPUT"
+      - name: Gate
+        env:
+          CHALK_CLIENT_ID: ${{ secrets.CHALK_CLIENT_ID }}
+          CHALK_CLIENT_SECRET: ${{ secrets.CHALK_CLIENT_SECRET }}
+        run: |
+          eval-gate --scorer intent-match \
+            --baseline-run ${{ vars.RELEASE_BASELINE_RUN_IDS }} \
+            --candidate-run ${{ steps.runs.outputs.ids }} \
+            --budget "latency_ms:p95<=1200" \
+            --comment gate.md
+      - if: always()
+        uses: marocchino/sticky-pull-request-comment@v2
+        with: { path: gate.md }

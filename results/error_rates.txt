@@ -1,0 +1,11 @@
+The gate's own error rates on synthetic data (200 trials per cell):
+  runs per side | false blocks (no change) | caught: 6 rows broken | caught: 12 rows broken
+  k=3           |   2/200                 |  52/200               | 152/200
+  k=5           |   4/200                 |  68/200               | 191/200
+
+How many rows a 5% drop needs (5% of rows start failing, k=5, 200 trials per cell):
+  rows | false blocks (no change) | caught
+  120  |   4/200                 |  68/200
+  240  |   3/200                 | 151/200
+  480  |   7/200                 | 198/200
+  960  |   0/200                 | 200/200

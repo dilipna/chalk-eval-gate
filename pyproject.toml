@@ -1,0 +1,16 @@
+[project]
+name = "chalk-eval-gate"
+version = "0.1.0"
+description = "Fail a pull request when a Chalk Evaluation regresses beyond run-to-run noise."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+chalk = ["chalkcompute>=2.15"]
+dev = ["pytest", "pyarrow"]
+
+[project.scripts]
+eval-gate = "eval_gate.cli:main"
+
+[tool.setuptools]
+packages = ["eval_gate"]

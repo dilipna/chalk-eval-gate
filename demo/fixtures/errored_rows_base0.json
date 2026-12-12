@@ -1,0 +1,964 @@
+{
+"rows": [
+{
+"id": "row-000",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 306.6120466751602
+}
+},
+{
+"id": "row-001",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 514.6108465386719
+}
+},
+{
+"id": "row-002",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 561.4269090091033
+}
+},
+{
+"id": "row-003",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 595.8104654794114
+}
+},
+{
+"id": "row-004",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 669.2746060342736
+}
+},
+{
+"id": "row-005",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 580.364349095729
+}
+},
+{
+"id": "row-006",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 741.469404094102
+}
+},
+{
+"id": "row-007",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 417.45857965995344
+}
+},
+{
+"id": "row-008",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 880.9455092579093
+}
+},
+{
+"id": "row-009",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 598.0083980853071
+}
+},
+{
+"id": "row-010",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 848.3468665734222
+}
+},
+{
+"id": "row-011",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 668.750225748913
+}
+},
+{
+"id": "row-012",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 652.0323608575145
+}
+},
+{
+"id": "row-013",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 690.1122579617193
+}
+},
+{
+"id": "row-014",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 757.8834332725794
+}
+},
+{
+"id": "row-015",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 485.59918029937353
+}
+},
+{
+"id": "row-016",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 556.0733459233888
+}
+},
+{
+"id": "row-017",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 496.8346723476152
+}
+},
+{
+"id": "row-018",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 961.1003816502671
+}
+},
+{
+"id": "row-019",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 641.5763884436761
+}
+},
+{
+"id": "row-020",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 667.1023855574385
+}
+},
+{
+"id": "row-021",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 783.1311898759161
+}
+},
+{
+"id": "row-022",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 394.98201190488123
+}
+},
+{
+"id": "row-023",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 834.3044183414345
+}
+},
+{
+"id": "row-024",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 653.0798744043266
+}
+},
+{
+"id": "row-025",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 645.6066292831588
+}
+},
+{
+"id": "row-026",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 202.48883695215477
+}
+},
+{
+"id": "row-027",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 735.4043996865396
+}
+},
+{
+"id": "row-028",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 456.15177383489385
+}
+},
+{
+"id": "row-029",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 444.9842396620734
+}
+},
+{
+"id": "row-030",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 442.14067310278176
+}
+},
+{
+"id": "row-031",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 1013.961071110179
+}
+},
+{
+"id": "row-032",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 651.7021117660175
+}
+},
+{
+"id": "row-033",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 724.9859237247597
+}
+},
+{
+"id": "row-034",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 741.3082559078875
+}
+},
+{
+"id": "row-035",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 836.9125530048085
+}
+},
+{
+"id": "row-036",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 640.2260035816416
+}
+},
+{
+"id": "row-037",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 564.4547754116317
+}
+},
+{
+"id": "row-038",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 551.2188344899411
+}
+},
+{
+"id": "row-039",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 703.6962685016425
+}
+},
+{
+"id": "row-040",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 695.5745760608354
+}
+},
+{
+"id": "row-041",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 519.3343202033369
+}
+},
+{
+"id": "row-042",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 398.8409009783817
+}
+},
+{
+"id": "row-043",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 846.6588941994793
+}
+},
+{
+"id": "row-044",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 762.290735139409
+}
+},
+{
+"id": "row-045",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 642.440493065011
+}
+},
+{
+"id": "row-046",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 585.1526088645758
+}
+},
+{
+"id": "row-047",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 769.8129925427664
+}
+},
+{
+"id": "row-048",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 544.7603066924173
+}
+},
+{
+"id": "row-049",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 589.7663948494215
+}
+},
+{
+"id": "row-050",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 256.6986708005878
+}
+},
+{
+"id": "row-051",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 769.0824244859225
+}
+},
+{
+"id": "row-052",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 719.0280273233423
+}
+},
+{
+"id": "row-053",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 573.1998906369117
+}
+},
+{
+"id": "row-054",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 700.8774009866281
+}
+},
+{
+"id": "row-055",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 537.8866553980041
+}
+},
+{
+"id": "row-056",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 750.0680783367
+}
+},
+{
+"id": "row-057",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 610.6744334442371
+}
+},
+{
+"id": "row-058",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 514.7168016041329
+}
+},
+{
+"id": "row-059",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 547.0450769213035
+}
+},
+{
+"id": "row-060",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 766.6478640879864
+}
+},
+{
+"id": "row-061",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 622.1359882441316
+}
+},
+{
+"id": "row-062",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 747.8141461579046
+}
+},
+{
+"id": "row-063",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 454.14421656194486
+}
+},
+{
+"id": "row-064",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 638.6389336710681
+}
+},
+{
+"id": "row-065",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 589.7164154574598
+}
+},
+{
+"id": "row-066",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 784.5669373873383
+}
+},
+{
+"id": "row-067",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 470.53864250017875
+}
+},
+{
+"id": "row-068",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 658.4717385505132
+}
+},
+{
+"id": "row-069",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 678.4766834468033
+}
+},
+{
+"id": "row-070",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 743.9795751124823
+}
+},
+{
+"id": "row-071",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 687.5206837835179
+}
+},
+{
+"id": "row-072",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 754.3694870503485
+}
+},
+{
+"id": "row-073",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 763.3748756747844
+}
+},
+{
+"id": "row-074",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 512.4843325042095
+}
+},
+{
+"id": "row-075",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 442.271650070688
+}
+},
+{
+"id": "row-076",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 680.1332203731699
+}
+},
+{
+"id": "row-077",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 656.7515846540666
+}
+},
+{
+"id": "row-078",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 682.7701848552914
+}
+},
+{
+"id": "row-079",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 642.1915689468046
+}
+},
+{
+"id": "row-080",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 632.5925206789019
+}
+},
+{
+"id": "row-081",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 508.6502046339291
+}
+},
+{
+"id": "row-082",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 395.47250803478266
+}
+},
+{
+"id": "row-083",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 574.1494884308664
+}
+},
+{
+"id": "row-084",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 567.2258721923138
+}
+},
+{
+"id": "row-085",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 373.5978656679147
+}
+},
+{
+"id": "row-086",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 511.54866099460656
+}
+},
+{
+"id": "row-087",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 329.2511293659912
+}
+},
+{
+"id": "row-088",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 731.6962934490111
+}
+},
+{
+"id": "row-089",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 336.17269699295014
+}
+},
+{
+"id": "row-090",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 491.2548590942198
+}
+},
+{
+"id": "row-091",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 794.7507773475081
+}
+},
+{
+"id": "row-092",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 320.6723694001177
+}
+},
+{
+"id": "row-093",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 254.93130891576232
+}
+},
+{
+"id": "row-094",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 447.600304178602
+}
+},
+{
+"id": "row-095",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 820.8166011569072
+}
+},
+{
+"id": "row-096",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 685.8352959768528
+}
+},
+{
+"id": "row-097",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 592.2333282303052
+}
+},
+{
+"id": "row-098",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 500.33117392465994
+}
+},
+{
+"id": "row-099",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 539.4016268937837
+}
+},
+{
+"id": "row-100",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 425.66310224449774
+}
+},
+{
+"id": "row-101",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 653.8758346494576
+}
+},
+{
+"id": "row-102",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 787.1843692563765
+}
+},
+{
+"id": "row-103",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 659.7627308880915
+}
+},
+{
+"id": "row-104",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 820.8960045790856
+}
+},
+{
+"id": "row-105",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 959.0492547103031
+}
+},
+{
+"id": "row-106",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 762.4151927220103
+}
+},
+{
+"id": "row-107",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 559.0384168098235
+}
+},
+{
+"id": "row-108",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 383.0219627735673
+}
+},
+{
+"id": "row-109",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 773.8007929703815
+}
+},
+{
+"id": "row-110",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 489.27775608426543
+}
+},
+{
+"id": "row-111",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 792.7424142498082
+}
+},
+{
+"id": "row-112",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 340.50699925303775
+}
+},
+{
+"id": "row-113",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 656.871326203096
+}
+},
+{
+"id": "row-114",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 774.419993316536
+}
+},
+{
+"id": "row-115",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 609.5736248041765
+}
+},
+{
+"id": "row-116",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 632.2411083318841
+}
+},
+{
+"id": "row-117",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 761.3875790809083
+}
+},
+{
+"id": "row-118",
+"score": 0.0,
+"error": null,
+"extra": {
+"latency_ms": 508.6495941261064
+}
+},
+{
+"id": "row-119",
+"score": 1.0,
+"error": null,
+"extra": {
+"latency_ms": 655.4421618384383
+}
+}
+]
+}
